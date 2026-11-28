@@ -6,19 +6,17 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 20:43:23 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 21:02:21 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/28 22:16:24 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include "libftprintf.h"
 
-static int	put_nbr_counter(int n)
+static int	put_nbr_counter(long num)
 {
-	long	num;
 	int		counter;
 
-	num = (long) n;
 	counter = 0;
 	if (num < 0)
 	{
@@ -41,6 +39,17 @@ int	print_int(va_list args)
 
 	output = 0;
 	n = va_arg(args, int);
+	output += put_nbr_counter(n);
+	return (output);
+}
+
+int	print_uint(va_list args)
+{
+	int		output;
+	t_uint	n;
+
+	output = 0;
+	n = va_arg(args, t_uint);
 	output += put_nbr_counter(n);
 	return (output);
 }

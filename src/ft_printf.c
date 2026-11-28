@@ -6,7 +6,7 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 17:32:42 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 22:12:05 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/28 22:15:28 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,6 +28,8 @@ static void	identify_token(const char **str, int *counter, va_list args)
 		*counter += print_int(args);
 	else if (**str == 'p')
 		*counter += print_ptr(args);
+	else if (**str == 'u')
+		*counter += print_uint(args);
 }
 
 int	ft_printf(const char *format, ...)
