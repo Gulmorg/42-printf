@@ -6,7 +6,7 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 22:22:24 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 22:31:29 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/29 00:20:33 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,6 @@ static int	put_xnbr_counter(long num, char isupper)
 			num += 7;
 		else
 			num += 39;
-		
 	}
 	ft_putchar_fd(num, 1);
 	counter++;

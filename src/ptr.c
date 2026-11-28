@@ -6,7 +6,7 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 21:04:41 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 22:10:14 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/29 00:13:02 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,6 +65,11 @@ int	print_ptr(va_list args)
 	int		counter;
 
 	ptr = va_arg(args, void *);
+	if (ptr == NULL)
+	{
+		ft_putstr_fd("(nil)", 1);
+		return (5);
+	}
 	counter = 2;
 	ft_putstr_fd("0x", 1);
 	counter += print_hex(ptr);
