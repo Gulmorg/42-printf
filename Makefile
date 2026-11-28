@@ -1,10 +1,12 @@
 NAME = libftprintf.a
 
-OBJDIR = obj
-SRC	= ft_printf.c str.c char.c
+SRC	= ft_printf.c str.c char.c int.c
+
 SRCS = $(addprefix src/, $(SRC))
+OBJDIR = obj
 OBJ = $(SRC:.c=.o)
 OBJS = $(addprefix $(OBJDIR)/, $(OBJ))
+
 CFLAGS = -c -Wall -Wextra -Werror -I libft -I .
 
 LFT_PATH = ./libft
