@@ -6,15 +6,46 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 17:32:42 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 18:16:43 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/28 20:20:35 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include "libftprintf.h"
+
+static void	identify_token(const char **str, int *counter, va_list args)
+{
+	(*str)++;
+	if (**str == '\0')
+		return ;
+	else if (**str == 's')
+		counter += print_str(args);
+	else if (**str == 'c')
+	{
+		print_char(args);
+	}
+}
 
 int	ft_printf(const char *format, ...)
 {
-	(void) format;
-	ft_putchar_fd('q', 1);
-	return (1);
+	va_list	args;
+	int		counter;
+
+	va_start(args, format);
+	counter = 0;
+	while (*format)
+	{
+		if (*format == '%')
+		{
+			identify_token(&format, &counter, args);
+			format++;
+		}
+		else
+		{
+			ft_putchar_fd(*format, 1);
+			format++;
+			counter++;
+		}
+	}
+	return (counter);
 }
