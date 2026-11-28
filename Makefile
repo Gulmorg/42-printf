@@ -1,6 +1,6 @@
 NAME = libftprintf.a
 
-SRC	= ft_printf.c str.c char.c int.c
+SRC	= ft_printf.c str.c char.c int.c ptr.c
 
 SRCS = $(addprefix src/, $(SRC))
 OBJDIR = obj
