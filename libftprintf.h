@@ -6,7 +6,7 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 17:31:55 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 22:15:46 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/28 22:31:43 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,8 @@ int	print_char(va_list args);
 int	print_percent(void);
 int	print_int(va_list args);
 int	print_uint(va_list args);
+int	print_xint(va_list args);
+int	print_xint_upper(va_list args);
 int	print_ptr(va_list args);
 
 #endif
