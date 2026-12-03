@@ -52,11 +52,18 @@ cc -Wall -Wextra -Werror main.c -L. -lftprintf -o program
 - %% Prints a percent sign.
 
 ```c
-ft_printf("The hexadecimal representation %s %d is %X\n", "of the number", 42, 42);
+#include "libftprintf.h"
+
+int	main(void)
+{
+	ft_printf("The hexadecimal representation %s %d is %X\n", "of the number", 42, 42);
+	return (0);
+}
 ```
 Output of the above example would be:
 ```sh
-The hexadecimal representation of the number 42 is 2A
+./a.out | cat -e
+The hexadecimal representation of the number 42 is 2A$
 ```
 
 ## Resources
