@@ -6,7 +6,7 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/28 17:32:42 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/29 00:19:23 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/12/03 19:21:55 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,6 +47,8 @@ int	ft_printf(const char *format, ...)
 	va_list	args;
 	int		counter;
 
+	if (!format)
+		return (-1);
 	va_start(args, format);
 	counter = 0;
 	while (*format)
