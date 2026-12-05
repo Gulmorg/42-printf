@@ -6,7 +6,7 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:39:32 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/26 17:02:38 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/12/02 02:08:58 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,8 @@
 
 void	ft_lstdelone(t_list *lst, void (*del)(void *))
 {
+	if (lst == NULL || del == NULL)
+		return ;
 	del(lst->content);
 	free(lst);
 }

@@ -6,22 +6,23 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:30:21 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/27 03:48:23 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/12/02 02:12:43 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	ft_lstadd_back(t_list **lst, t_list *new)
+void	ft_lstadd_back(t_list **lst, t_list *node)
 {
-	t_list	*start;
+	t_list	*last;
 
-	start = *lst;
-	if ((*lst) == (void *) 0)
-		*lst = new;
-	while ((*lst)->next)
-		(*lst) = (*lst)->next;
-	(*lst)->next = new;
-	new->next = (void *) 0;
-	*lst = start;
+	if (lst == NULL || node == NULL)
+		return ;
+	if ((*lst) == NULL)
+		*lst = node;
+	else
+	{
+		last = ft_lstlast(*lst);
+		(last)->next = node;
+	}
 }

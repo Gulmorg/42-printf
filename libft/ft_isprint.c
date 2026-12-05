@@ -6,11 +6,11 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 18:07:35 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/24 18:16:21 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/30 23:04:00 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isprint(char c)
+int	ft_isprint(int c)
 {
-	return (c != 127 && c >= 32);
+	return (c >= 32 && c < 127);
 }

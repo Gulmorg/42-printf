@@ -6,12 +6,11 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 22:30:07 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 15:41:13 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/12/02 22:21:04 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <stdlib.h>
-#include <stddef.h>
 #include "libft.h"
 
 static char	is_word_end(char const *s, char c, size_t i)
@@ -23,13 +22,13 @@ static char	is_word_end(char const *s, char c, size_t i)
 
 static void	free_arr(char **output)
 {
-	char	**arr;
+	size_t	i;
 
-	arr = output;
-	while (arr)
+	i = 0;
+	while (output[i])
 	{
-		free(arr);
-		(arr)++;
+		free(output[i]);
+		i++;
 	}
 	free(output);
 }
@@ -49,7 +48,7 @@ static int	try_populate_arr_step(char const *s, char c, char ***output)
 		{
 			while (!is_word_end(s, c, i + j) && s[i + j] != c)
 				j++;
-			(*output)[i_o] = malloc(j + 2);
+			(*output)[i_o] = ft_calloc(j + 2, sizeof(char));
 			if ((*output)[i_o] == NULL)
 				return (1);
 			ft_strlcpy((*output)[i_o], (s + i), j + 2);
@@ -76,7 +75,7 @@ static char	**calc_malloc(char const *s, char c)
 			j++;
 		i++;
 	}
-	output = malloc((j + 1) * sizeof(char *));
+	output = ft_calloc((j + 1), sizeof(char *));
 	return (output);
 }
 
@@ -84,6 +83,8 @@ char	**ft_split(char const *str, char delim)
 {
 	char	**output;
 
+	if (str == NULL)
+		return (NULL);
 	output = calc_malloc(str, delim);
 	if (output == NULL)
 		return (NULL);

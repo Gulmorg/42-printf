@@ -6,11 +6,11 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 17:38:33 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/24 18:03:59 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/30 12:10:15 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isalpha(char c)
+int	ft_isalpha(int c)
 {
 	return ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z'));
 }

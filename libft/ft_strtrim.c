@@ -6,7 +6,7 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 21:44:19 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 15:18:24 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/12/02 22:26:26 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,7 +40,8 @@ static int	calculate_size(char const *str, char const *set, size_t *start)
 	while (is_char_in_set(str[i], set))
 	{
 		i--;
-		size--;
+		if (size != 0)
+			size--;
 	}
 	return (size + 1);
 }
@@ -52,6 +53,8 @@ char	*ft_strtrim(char const *str, char const *set)
 	size_t	i;
 	char	*output;
 
+	if (str == NULL || set == NULL)
+		return (NULL);
 	size = calculate_size(str, set, &start);
 	output = malloc(size);
 	if (output == NULL)

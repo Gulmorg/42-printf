@@ -6,11 +6,11 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 01:38:43 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/25 01:44:18 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/12/01 16:07:58 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-char	ft_toupper(char c)
+int	ft_toupper(int c)
 {
 	if (c >= 'a' && c <= 'z')
 		return (c - 32);

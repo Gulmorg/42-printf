@@ -48,8 +48,11 @@ CFLAGS = -c -Wall -Wextra -Werror
 
 all: $(NAME)
 
-$(NAME) : $(OBJS)
+$(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
+
+$(OBJS): %.o: %.c
+	cc $(CFLAGS) $^ -o $@
 
 clean:
 	rm -f $(OBJS)

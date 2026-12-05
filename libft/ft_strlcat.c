@@ -6,11 +6,10 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 02:49:23 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 15:43:17 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/30 23:55:29 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
 #include "libft.h"
 
 size_t	ft_strlcat(char *dest, const char *src, size_t size)

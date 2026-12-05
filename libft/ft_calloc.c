@@ -6,7 +6,7 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 20:46:05 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 15:16:17 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/12/03 22:51:05 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,8 +18,8 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	void	*o;
 
 	if (nmemb == 0 || size == 0)
-		return (malloc(0));
-	if (nmemb >= 0x7fffffff || size >= 0x7fffffff)
+		return (malloc(1));
+	if (__SIZE_MAX__ / nmemb < size)
 		return (NULL);
 	o = malloc(nmemb * size);
 	if (o == NULL)

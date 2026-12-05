@@ -6,11 +6,11 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 01:44:41 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/26 23:27:16 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/12/01 16:06:21 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-char	ft_tolower(char c)
+int	ft_tolower(int c)
 {
 	if (c >= 'A' && c <= 'Z')
 		return (c + 32);

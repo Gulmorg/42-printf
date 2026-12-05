@@ -6,11 +6,11 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 17:48:16 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/24 18:04:07 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/30 12:10:25 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isdigit(char c)
+int	ft_isdigit(int c)
 {
 	return (c >= '0' && c <= '9');
 }

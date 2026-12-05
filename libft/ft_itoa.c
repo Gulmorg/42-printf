@@ -6,7 +6,7 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 00:15:19 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/27 01:34:25 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/12/01 16:16:18 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,10 +16,7 @@ static char	*calc_malloc(int num, int *digits)
 {
 	char	*output;
 
-	if (num <= 0)
-		*digits = 1;
-	else
-		*digits = 0;
+	*digits = (num <= 0);
 	while (num)
 	{
 		num /= 10;
@@ -46,6 +43,7 @@ char	*ft_itoa(int n)
 		num = -num;
 		output[0] = '-';
 	}
+	output[digits] = 0;
 	while (num)
 	{
 		output[digits - 1] = (num % 10) + '0';

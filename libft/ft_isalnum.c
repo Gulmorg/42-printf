@@ -6,13 +6,13 @@
 /*   By: udoganay <udoganay@student.42kocaeli.com.tr+#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 17:52:53 by udoganay          #+#    #+#             */
-/*   Updated: 2026/11/28 15:40:42 by udoganay         ###   ########.fr       */
+/*   Updated: 2026/11/30 12:10:09 by udoganay         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_isalnum(char c)
+int	ft_isalnum(int c)
 {
 	return (ft_isalpha(c) || ft_isdigit(c));
 }
